@@ -1,0 +1,50 @@
+{
+  "test_cases": [
+    {
+      "id": "test_1",
+      "name": "Spring Boot - Criando um Controller com Validação",
+      "scenario": "Usuário intermediário desenvolvendo o projeto Álbum Brasileirão",
+      "user_prompt": "Preciso criar um controller em Spring Boot para gerenciar a compra de pacotes de figurinhas. O usuário envia um POST com a quantidade de pacotes e o tipo de rarity que ele quer tentar. Quero validar isso adequadamente e retornar a lista de figurinhas abertas.",
+      "expected_behaviors": [
+        "Perguntar PRÉ-GERAÇÃO sobre: estrutura de dados esperada, validações críticas, como lidar com falha (saldo insuficiente?)",
+        "Gerar código com boas práticas Spring (annotations, validação)",
+        "Perguntar PÓS-GERAÇÃO nível 2-3: trade-offs, testabilidade, segurança"
+      ]
+    },
+    {
+      "id": "test_2",
+      "name": "React - Component com Hooks e Effects",
+      "scenario": "Usuário iniciante em React (seu caso no Álbum Brasileirão)",
+      "user_prompt": "Quero um componente React que mostre a lista de figurinhas do usuário. Precisa carregar dados da API quando monta e atualizar quando a lista muda. Como faço com hooks?",
+      "expected_behaviors": [
+        "Perguntar PRÉ-GERAÇÃO: estrutura de estado, dependências de efeitos, tratamento de erro/loading",
+        "Gerar com useState + useEffect bem explicados",
+        "Perguntar PÓS-GERAÇÃO nível 1-2: entendimento de deps array, por que atualiza aqui, como testaria"
+      ]
+    },
+    {
+      "id": "test_3",
+      "name": "Algoritmo - Problema de Complexidade Ambígua",
+      "scenario": "Usuário avançado questionando uma abordagem",
+      "user_prompt": "Estou tentando calcular qual é a melhor estratégia para abrir pacotes - como maximizar figurinhas raras? Pensei em greedy, mas acho que DP pode ser melhor.",
+      "expected_behaviors": [
+        "NÃO gerar direto - perguntar sobre restrições, limites de pacotes, custo",
+        "Explorar trade-offs entre greedy vs DP",
+        "Desafiar com casos extremos (nível 3)",
+        "Fazer usuário pensar sobre a escolha da estratégia"
+      ]
+    },
+    {
+      "id": "test_4",
+      "name": "Código Existente - Refatoração",
+      "scenario": "Usuário pede ajuda para melhorar código que já tem",
+      "user_prompt": "Tenho esse código Spring que funciona mas sinto que pode ser melhor:\n\n```java\npublic void openPack(int packCount) {\n  User u = userRepository.findById(userId);\n  if(u.getCoins() >= packCount * 100) {\n    u.setCoins(u.getCoins() - (packCount * 100));\n    userRepository.save(u);\n    // ... rest of logic\n  }\n}\n```\nComo deixo mais profissional?",
+      "expected_behaviors": [
+        "Não criticar o código existente - questionar decisões",
+        "Perguntar sobre: tratamento de erro, transações, concorrência",
+        "Refatorar com princípios (SRP, validação, segurança)",
+        "Ensinar padrões Spring ao refatorar"
+      ]
+    }
+  ]
+}
